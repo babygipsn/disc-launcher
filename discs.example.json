@@ -1,0 +1,36 @@
+{
+  "poll_seconds": 2,
+  "launch_disc_already_inserted": false,
+  "watch_drive_types": [
+    "cdrom",
+    "removable"
+  ],
+  "discs": {
+    "_comment": "Key = the disc's volume label, or the contents of a disc.id file at its root. Keys starting with _ are ignored. SERIAL:XXXXXXXX matches a volume serial instead.",
+    "GDASH": {
+      "name": "Geometry Dash",
+      "open": "steam://rungameid/322170"
+    },
+    "FORTNITE": {
+      "name": "Fortnite",
+      "open": "com.epicgames.launcher://apps/fn%3A4fe75bbc5a674f4f9b356b5c90567da5%3AFortnite?action=launch&silent=true"
+    },
+    "MYMODPACK": {
+      "name": "Example: launcher with arguments",
+      "open": "C:/Program Files/Some Launcher/launcher.exe",
+      "args": [
+        "launch",
+        "--profile",
+        "My Profile"
+      ]
+    },
+    "RETRO": {
+      "name": "Example: a shortcut in the shortcuts/ folder",
+      "open": "Retro Emulator.lnk"
+    },
+    "SERIAL:1A2B3C4D": {
+      "name": "Example: match a disc by volume serial, not label",
+      "open": "steam://rungameid/000000"
+    }
+  }
+}

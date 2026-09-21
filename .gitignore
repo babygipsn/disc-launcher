@@ -1,0 +1,11 @@
+# your own configuration - copy discs.example.json to discs.json
+discs.json
+
+# runtime
+*.log
+__pycache__/
+*.pyc
+
+# staged disc.id payloads and any local shortcuts
+to-burn/
+shortcuts/
